@@ -403,5 +403,588 @@
 "Laisser tiédir les roulés avant d'ajouter le glaçage."
 ],
 "notes": "La recette donne 8 à 10 petits roulés ; les valeurs sont calculées pour 9.\nSans sucre glace, utiliser du sucre blanc mixé très finement dans un appareil adapté. Un sucre insuffisamment fin donnera un glaçage granuleux."
+},
+{
+"id": "brownie-healthy",
+"created": 1796500000000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/brownie-healthy.svg",
+"notes": "155 kcal par part, indiquées sur la recette d'origine. Les étapes ont été ajoutées (la recette ne donnait que les ingrédients).",
+"tags": [
+"chocolat",
+"healthy",
+"léger"
+],
+"title": "Brownie healthy",
+"cat": "gouter",
+"diff": "facile",
+"time": 35,
+"servings": 7,
+"unit": "parts",
+"desc": "Un brownie bien chocolaté allégé grâce à la compote, avec des noix pour le croquant.",
+"kcal": 155,
+"prot": 4.3,
+"gluc": 13,
+"lip": 8.9,
+"ingredients": [
+"90 g de farine complète",
+"1 compote de pommes (100 g)",
+"10 ml de lait",
+"125 g de chocolat noir",
+"2 œufs",
+"25 g de noix"
+],
+"steps": [
+"Préchauffer le four à 180 °C et chemiser un petit moule (environ 20 × 20 cm) de papier cuisson.",
+"Faire fondre le chocolat noir avec le lait au bain-marie ou au micro-ondes, par tranches de 30 secondes, en remuant.",
+"Dans un saladier, fouetter les œufs avec la compote, puis ajouter le chocolat fondu.",
+"Incorporer la farine complète, puis les noix grossièrement concassées.",
+"Verser dans le moule et enfourner 20 à 25 minutes : le centre doit rester légèrement fondant.",
+"Laisser refroidir avant de couper en 7 parts."
+]
+},
+{
+"id": "coeur-coulant-chocolat",
+"created": 1796500001000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/coeur-coulant-chocolat.svg",
+"notes": "250 kcal par fondant, indiquées sur la recette. Astuce : 30 min au congélateur avant cuisson pour un cœur encore plus coulant (compter alors 2 min de cuisson en plus). Étapes ajoutées.",
+"tags": [
+"chocolat",
+"sans beurre",
+"léger"
+],
+"title": "Cœur coulant chocolat sans matières grasses",
+"cat": "dessert",
+"diff": "facile",
+"time": 25,
+"servings": 4,
+"unit": "pieces",
+"desc": "Des fondants au cœur coulant, sans beurre ni huile : la compote fait tout le travail.",
+"kcal": 250,
+"prot": 6.7,
+"gluc": 21,
+"lip": 15.3,
+"ingredients": [
+"1 compote de pommes (100 g)",
+"40 g de farine",
+"2 œufs",
+"120 g de chocolat noir"
+],
+"steps": [
+"Préchauffer le four à 200 °C. Graisser légèrement (ou chemiser) 4 ramequins.",
+"Faire fondre le chocolat noir au bain-marie ou au micro-ondes.",
+"Fouetter les œufs avec la compote, puis ajouter le chocolat fondu.",
+"Incorporer la farine sans trop travailler la pâte.",
+"Répartir dans les ramequins et cuire 8 à 10 minutes : les bords sont cuits, le centre tremble encore.",
+"Démouler délicatement et servir tiède."
+]
+},
+{
+"id": "brioches-express-chocolat",
+"created": 1796500002000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/brioches-express-chocolat.svg",
+"notes": "110 kcal par brioche, indiquées sur la recette. Étapes ajoutées.",
+"tags": [
+"chocolat",
+"sans pousse",
+"protéiné"
+],
+"title": "Brioches express au chocolat",
+"cat": "petitdej",
+"diff": "facile",
+"time": 30,
+"servings": 10,
+"unit": "pieces",
+"desc": "Petites brioches moelleuses sans levure boulangère ni temps de pousse, avec des pépites de chocolat.",
+"kcal": 110,
+"prot": 4.4,
+"gluc": 19.5,
+"lip": 1.2,
+"ingredients": [
+"200 g de farine",
+"200 g de skyr ou de fromage blanc",
+"1/2 sachet de levure chimique",
+"2 c. à soupe de sucrant au choix",
+"1 poignée de pépites de chocolat"
+],
+"steps": [
+"Préchauffer le four à 180 °C.",
+"Mélanger la farine, la levure chimique et le sucrant.",
+"Ajouter le skyr (ou le fromage blanc) et pétrir jusqu'à obtenir une pâte souple. Si elle colle trop, ajouter un peu de farine.",
+"Incorporer les pépites de chocolat.",
+"Former 10 petites boules et les déposer sur une plaque recouverte de papier cuisson. Les badigeonner d'un peu de lait pour qu'elles dorent.",
+"Enfourner 18 à 20 minutes, jusqu'à ce qu'elles soient bien dorées."
+]
+},
+{
+"id": "tartelettes-framboises",
+"created": 1796500003000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/tartelettes-framboises.svg",
+"notes": "Les quantités sont proposées par moi : la recette d'origine ne donnait que les étapes. Ajuste à ton goût.",
+"tags": [
+"sans cuisson",
+"fruits rouges"
+],
+"title": "Tartelettes framboises sans pâte",
+"cat": "dessert",
+"diff": "facile",
+"time": 20,
+"servings": 6,
+"unit": "pieces",
+"desc": "Base de biscuits, crème mascarpone à la vanille et framboises fraîches, sans cuisson.",
+"kcal": 365,
+"prot": 3.8,
+"gluc": 27.5,
+"lip": 25.6,
+"ingredients": [
+"Pour la base :",
+"150 g de biscuits secs (type petit-beurre)",
+"60 g de beurre fondu",
+"Pour la crème :",
+"200 g de mascarpone",
+"30 g de sucre glace",
+"1 c. à café d'extrait de vanille",
+"Pour le dessus :",
+"250 g de framboises fraîches"
+],
+"steps": [
+"Émietter les biscuits (au mixeur ou dans un sac avec un rouleau).",
+"Mélanger les miettes avec le beurre fondu.",
+"Tasser le mélange au fond et sur les bords de 6 moules à muffins (le fond d'un verre aide bien). Réserver 30 minutes au frais.",
+"Fouetter le mascarpone avec le sucre glace et la vanille, puis garnir les fonds de tartelettes.",
+"Poser les framboises fraîches sur la crème et garder au frais jusqu'au service."
+]
+},
+{
+"id": "apple-crumble-healthy",
+"created": 1796500004000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/apple-crumble-healthy.svg",
+"notes": "Recette d'origine en anglais : 1 cup de flocons d'avoine ≈ 90 g, 3 tbsp de beurre ≈ 40 g.",
+"tags": [
+"pommes",
+"healthy",
+"5 ingrédients"
+],
+"title": "Crumble aux pommes healthy",
+"cat": "dessert",
+"diff": "facile",
+"time": 45,
+"servings": 6,
+"unit": "parts",
+"desc": "Le crumble en 5 ingrédients : pommes à la cannelle et dessus croustillant aux flocons d'avoine et au miel.",
+"kcal": 225,
+"prot": 2.5,
+"gluc": 37,
+"lip": 6.8,
+"ingredients": [
+"1 kg de pommes (épluchées et coupées en lamelles)",
+"90 g de flocons d'avoine",
+"3 c. à soupe de miel",
+"1 c. à café de cannelle",
+"40 g de beurre froid en dés"
+],
+"steps": [
+"Préchauffer le four à 180 °C.",
+"Disposer les pommes dans un plat à gratin et les saupoudrer de cannelle.",
+"Mélanger les flocons d'avoine, le miel et le beurre froid du bout des doigts jusqu'à obtenir un mélange sableux, puis l'étaler sur les pommes.",
+"Enfourner 30 à 35 minutes, jusqu'à ce que le dessus soit doré et que les pommes bouillonnent."
+]
+},
+{
+"id": "pate-pizza-maison",
+"created": 1796500005000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/pate-pizza-maison.svg",
+"notes": "Pour 1 pizza (environ 2 parts). Valeurs pour la pâte seule, sans garniture. Le sel et les étapes ont été ajoutés.",
+"tags": [
+"pâte maison",
+"base",
+"pizza"
+],
+"title": "Pâte à pizza maison au yaourt",
+"cat": "plat",
+"diff": "facile",
+"time": 20,
+"servings": 2,
+"unit": "parts",
+"desc": "Pâte à pizza express sans levure boulangère, pour remplacer la pâte industrielle.",
+"kcal": 225,
+"prot": 7,
+"gluc": 36,
+"lip": 5.5,
+"ingredients": [
+"100 g de farine T80",
+"75 g de yaourt nature",
+"1/2 c. à soupe d'huile d'olive",
+"1/2 sachet de levure chimique",
+"1 pincée de sel"
+],
+"steps": [
+"Mélanger la farine, la levure chimique et le sel.",
+"Ajouter le yaourt et l'huile d'olive, puis pétrir 2 à 3 minutes jusqu'à obtenir une boule lisse.",
+"Laisser reposer 10 minutes, puis étaler finement sur du papier cuisson.",
+"Garnir selon tes envies et cuire 12 à 15 minutes à 220 °C."
+]
+},
+{
+"id": "pate-brisee-maison",
+"created": 1796500006000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/pate-brisee-maison.svg",
+"notes": "Pour 1 tarte (6 parts). Valeurs pour la pâte seule. Étapes ajoutées.",
+"tags": [
+"pâte maison",
+"base",
+"tarte",
+"quiche"
+],
+"title": "Pâte brisée maison à l'huile d'olive",
+"cat": "plat",
+"diff": "facile",
+"time": 15,
+"servings": 6,
+"unit": "parts",
+"desc": "Pâte brisée sans beurre pour quiches et tartes salées.",
+"kcal": 187,
+"prot": 4.2,
+"gluc": 28.3,
+"lip": 5.5,
+"ingredients": [
+"250 g de farine",
+"30 g d'huile d'olive",
+"120 ml d'eau",
+"1 c. à café de sel"
+],
+"steps": [
+"Mélanger la farine et le sel dans un saladier.",
+"Ajouter l'huile d'olive et frotter entre les mains pour obtenir un mélange sableux.",
+"Verser l'eau petit à petit en mélangeant jusqu'à former une boule (tu n'auras peut-être pas besoin de toute l'eau).",
+"Filmer et laisser reposer 30 minutes au frais si tu as le temps.",
+"Étaler et foncer le moule. Pour une garniture humide (quiche), précuire 10 minutes à 180 °C."
+]
+},
+{
+"id": "pate-sablee-maison",
+"created": 1796500007000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/pate-sablee-maison.svg",
+"notes": "Pour 1 fond de tarte (6 parts). Ajoute 20 à 30 g de sucre si tu la veux plus sucrée. Étapes ajoutées.",
+"tags": [
+"pâte maison",
+"base",
+"tarte",
+"sans beurre"
+],
+"title": "Pâte sablée maison à la compote",
+"cat": "dessert",
+"diff": "facile",
+"time": 15,
+"servings": 6,
+"unit": "parts",
+"desc": "Pâte sablée sans beurre ni sucre ajouté, pour tartes aux fruits.",
+"kcal": 98,
+"prot": 3.9,
+"gluc": 15.2,
+"lip": 1.3,
+"ingredients": [
+"140 g de farine T150",
+"1 œuf",
+"30 g de compote de pommes",
+"10 ml d'extrait de vanille"
+],
+"steps": [
+"Mélanger la farine, l'œuf, la compote et la vanille.",
+"Former une boule sans trop travailler la pâte.",
+"Filmer et laisser reposer 30 minutes au frais.",
+"Étaler, foncer le moule et piquer le fond à la fourchette.",
+"Cuire à blanc 15 à 20 minutes à 180 °C avant de garnir."
+]
+},
+{
+"id": "pate-feuilletee-maison",
+"created": 1796500008000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/pate-feuilletee-maison.svg",
+"notes": "Pour 1 tarte (6 parts). Sans beurre, le feuilletage est plus léger qu'une pâte feuilletée classique. Le sel et les étapes ont été ajoutés.",
+"tags": [
+"pâte maison",
+"base",
+"tarte",
+"sans beurre"
+],
+"title": "Pâte feuilletée maison sans beurre",
+"cat": "plat",
+"diff": "moyen",
+"time": 45,
+"servings": 6,
+"unit": "parts",
+"desc": "Alternative à la pâte feuilletée industrielle, à l'huile d'olive et à l'huile de coco.",
+"kcal": 211,
+"prot": 4,
+"gluc": 24,
+"lip": 10.8,
+"ingredients": [
+"200 g de farine T70",
+"100 ml de lait",
+"30 g d'huile d'olive",
+"30 g d'huile de coco",
+"1 pincée de sel"
+],
+"steps": [
+"Mélanger la farine et le sel.",
+"Ajouter le lait, l'huile d'olive et l'huile de coco fondue, puis pétrir jusqu'à obtenir une pâte lisse.",
+"Filmer et laisser reposer 30 minutes au frais.",
+"Étaler en rectangle, plier en trois comme une lettre, tourner d'un quart de tour, puis recommencer 2 ou 3 fois pour créer des couches.",
+"Étaler à l'épaisseur voulue et cuire à 200 °C jusqu'à ce que la pâte soit dorée."
+]
+},
+{
+"id": "gnocchi-tomate-burrata",
+"created": 1796500009000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/gnocchi-tomate-burrata.svg",
+"notes": "Les quantités sont proposées par moi : la recette d'origine ne donnait que la description (gnocchis, tomates en boîte, crème, parmesan, burrata).",
+"tags": [
+"gnocchis",
+"rapide",
+"fromage"
+],
+"title": "Gnocchis tomate crémeux et burrata",
+"cat": "plat",
+"diff": "facile",
+"time": 30,
+"servings": 2,
+"unit": "pers",
+"desc": "Gnocchis dans une sauce tomate à la crème et au parmesan, avec une burrata fondante au centre.",
+"kcal": 770,
+"prot": 27.5,
+"gluc": 92,
+"lip": 31,
+"ingredients": [
+"500 g de gnocchis",
+"1 boîte de tomates concassées (400 g)",
+"1 gousse d'ail",
+"1 c. à soupe d'huile d'olive",
+"100 ml de crème liquide",
+"30 g de parmesan râpé",
+"1 burrata (125 g)",
+"Quelques feuilles de basilic",
+"1 pincée de piment (facultatif)",
+"Sel, poivre"
+],
+"steps": [
+"Faire revenir l'ail émincé dans l'huile d'olive 1 minute à feu moyen.",
+"Ajouter les tomates concassées, saler, poivrer (et pimenter) puis laisser mijoter 10 minutes.",
+"Pendant ce temps, faire dorer les gnocchis dans une autre poêle avec un filet d'huile (ou les cuire à l'eau 2 minutes).",
+"Ajouter la crème et le parmesan dans la sauce, mélanger, puis ajouter les gnocchis.",
+"Déposer la burrata au centre, parsemer de basilic et servir aussitôt."
+]
+},
+{
+"id": "gnocchi-poulet-epinards",
+"created": 1796500010000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/gnocchi-poulet-epinards.svg",
+"notes": "573 kcal pour l'assiette, indiquées sur la recette (gnocchis 293, crème 167, poulet 102, épinards 12). Étapes ajoutées.",
+"tags": [
+"gnocchis",
+"poulet",
+"rapide",
+"protéiné"
+],
+"title": "Gnocchis poulet, épinards et crème",
+"cat": "plat",
+"diff": "facile",
+"time": 20,
+"servings": 1,
+"unit": "pers",
+"desc": "Assiette complète et rassasiante : gnocchis dorés, poulet et épinards dans une sauce crémeuse.",
+"kcal": 573,
+"prot": 33.5,
+"gluc": 52.5,
+"lip": 25,
+"ingredients": [
+"150 g de gnocchis au fromage",
+"100 g de blanc de poulet",
+"50 g d'épinards frais",
+"50 ml de crème",
+"Sel, poivre"
+],
+"steps": [
+"Couper le poulet en dés, saler, poivrer et le faire dorer 5 à 6 minutes dans une poêle. Réserver.",
+"Dans la même poêle, faire dorer les gnocchis 4 à 5 minutes.",
+"Ajouter les épinards et laisser tomber 1 à 2 minutes.",
+"Remettre le poulet, verser la crème, mélanger et laisser napper 1 minute. Servir chaud."
+]
+},
+{
+"id": "berry-chocolate-fudge-bites",
+"created": 1796500011000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/berry-chocolate-fudge-bites.svg",
+"notes": "Les quantités sont proposées par moi : la recette d'origine était une vidéo sans liste d'ingrédients.",
+"tags": [
+"sans cuisson",
+"fruits rouges",
+"chocolat",
+"healthy"
+],
+"title": "Bouchées fudge chocolat et fruits rouges",
+"cat": "dessert",
+"diff": "facile",
+"time": 15,
+"servings": 12,
+"unit": "pieces",
+"desc": "Fudge glacé au yaourt grec et au chocolat noir, recouvert de fruits rouges. Une idée de dessert plus healthy.",
+"kcal": 83,
+"prot": 2,
+"gluc": 6.1,
+"lip": 5.5,
+"ingredients": [
+"250 g de yaourt grec",
+"100 g de chocolat noir",
+"1 c. à soupe de miel ou de sirop d'érable (facultatif)",
+"200 g de fruits rouges (fraises, framboises, myrtilles)"
+],
+"steps": [
+"Faire fondre le chocolat noir et le laisser tiédir quelques minutes.",
+"Mélanger le chocolat avec le yaourt grec (et le miel) jusqu'à obtenir une crème lisse.",
+"Étaler dans un petit plat chemisé de papier cuisson, sur environ 2 cm d'épaisseur.",
+"Couvrir de fruits rouges (fraises coupées, framboises, myrtilles) en appuyant légèrement.",
+"Placer au congélateur au moins 2 heures, puis couper en 12 bouchées. Sortir 5 minutes avant de déguster."
+]
+},
+{
+"id": "brookies",
+"created": 1796500012000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/brookies.svg",
+"notes": "La recette d'origine ne précisait pas la quantité de beurre : j'ai mis 100 g dans chaque pâte (valeur classique).",
+"tags": [
+"chocolat",
+"cookie",
+"brownie"
+],
+"title": "Brookies",
+"cat": "gouter",
+"diff": "moyen",
+"time": 50,
+"servings": 16,
+"unit": "parts",
+"desc": "Le meilleur des deux mondes : une couche de brownie moelleux et une couche de cookie croustillant.",
+"kcal": 350,
+"prot": 4.7,
+"gluc": 39.4,
+"lip": 18.8,
+"ingredients": [
+"Pour la pâte à brownie :",
+"200 g de chocolat noir",
+"100 g de beurre",
+"150 g de sucre",
+"3 œufs",
+"100 g de farine",
+"1 pincée de sel",
+"1 c. à café d'extrait de vanille (facultatif)",
+"Pour la pâte à cookie :",
+"100 g de beurre mou",
+"100 g de sucre roux",
+"50 g de sucre blanc",
+"1 œuf",
+"1/2 c. à café de levure chimique",
+"1 c. à café de vanille",
+"180 g de farine",
+"100 g de pépites de chocolat"
+],
+"steps": [
+"Préchauffer le four à 180 °C et chemiser un moule carré (environ 22 × 22 cm).",
+"Brownie : faire fondre le chocolat avec le beurre. Fouetter les œufs avec le sucre, la vanille et le sel, ajouter le chocolat fondu puis la farine. Verser dans le moule.",
+"Cookie : mélanger le beurre mou avec les deux sucres jusqu'à obtenir une texture crémeuse. Ajouter l'œuf et la vanille, puis la farine et la levure, et enfin les pépites.",
+"Répartir la pâte à cookie en morceaux sur le brownie, en l'aplatissant un peu.",
+"Enfourner 25 à 30 minutes. Le centre doit rester légèrement fondant : la lame d'un couteau doit ressortir un peu humide, sans pâte crue.",
+"Laisser refroidir complètement avant de découper."
+]
+},
+{
+"id": "barres-banane-avoine-chocolat",
+"created": 1796500020000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "Pinterest",
+"photo": "photos/barres-banane-avoine-chocolat.svg",
+"title": "Barres banane-avoine au chocolat et fruits secs",
+"cat": "gouter",
+"diff": "facile",
+"time": 35,
+"servings": 12,
+"unit": "pieces",
+"desc": "Barres croustillantes à la banane et aux flocons d'avoine, nappées de chocolat noir et garnies de fruits secs. Sans sucre ajouté.",
+"kcal": 125,
+"prot": 3,
+"gluc": 13.7,
+"lip": 6.3,
+"tags": [
+"healthy",
+"sans sucre ajouté",
+"chocolat"
+],
+"ingredients": [
+"2 bananes bien mûres",
+"120 g de flocons d'avoine",
+"100 g de chocolat noir",
+"50 g de fruits secs (amandes, noisettes, noix, noix de cajou)"
+],
+"steps": [
+"Préchauffer le four à 180 °C et couvrir une plaque de papier cuisson.",
+"Écraser les bananes à la fourchette, puis mélanger avec les flocons d'avoine.",
+"Étaler en un grand rectangle d'environ 1 cm d'épaisseur.",
+"Enfourner 20 à 25 minutes, jusqu'à ce que les bords soient dorés et croustillants. À la sortie du four, couper en 12 barres tant que c'est tiède.",
+"Faire fondre le chocolat et en napper chaque barre, puis poser les fruits secs (ou des fruits, au choix).",
+"Placer 15 minutes au congélateur pour que le chocolat durcisse, puis déguster."
+],
+"notes": "Les quantités sont proposées par moi : le commentaire d'origine disait seulement « une banane, des flocons d'avoine ». 1 banane suffit pour une demi-plaque (6 barres). À conserver au frais."
 }
 ]

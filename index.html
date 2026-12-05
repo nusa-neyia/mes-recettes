@@ -337,7 +337,7 @@ async function deleteRecipe(id){
 }
 
 /* ---------- pictures ---------- */
-function photoSrc(p){if(typeof p!=="string"||!p)return"";if(/^photos\/[\w-]+\.(jpg|jpeg|png|webp)$/.test(p))return p;if(/^data:image\/(jpeg|png|webp);base64,/.test(p))return p;if(/^[\w-]+$/.test(p))return"/_blob/"+p;return""}
+function photoSrc(p){if(typeof p!=="string"||!p)return"";if(/^photos\/[\w-]+\.(jpg|jpeg|png|webp|svg)$/.test(p))return p;if(/^data:image\/(jpeg|png|webp);base64,/.test(p))return p;if(/^[\w-]+$/.test(p))return"/_blob/"+p;return""}
 function plate(r){
   const cat=catOf(r.cat);let s=0;for(const ch of r.id||"x")s=(s*31+ch.charCodeAt(0))%2147483647;s=s||7;
   const rnd=()=>(s=s*16807%2147483647)/2147483647,f=cat.food;let g="";
