@@ -300,11 +300,11 @@ function saveLocal(){kvSet("recipes",clone(recipes))}
 async function saveRecipe(r){
   const body=JSON.parse(JSON.stringify(r));delete body.id;
   if(mode==="db"){await db.collection("recipes").doc(r.id).set(body)}
-  else{const i=recipes.findIndex(x=>x.id===r.id);if(i>=0)recipes[i]=r;else recipes.unshift(r);saveLocal();render()}
+  else{const i=recipes.findIndex(x=>x.id===r.id);if(i>=0)recipes[i]=r;else recipes.unshift(r);saveLocal();const del=kvGet("deleted")||[];if(del.includes(r.id))kvSet("deleted",del.filter(x=>x!==r.id));render()}
 }
 async function deleteRecipe(id){
   if(mode==="db"){await db.collection("recipes").doc(id).delete()}
-  else{recipes=recipes.filter(x=>x.id!==id);saveLocal();render()}
+  else{recipes=recipes.filter(x=>x.id!==id);saveLocal();kvSet("deleted",[...new Set([...(kvGet("deleted")||[]),id])]);render()}
 }
 
 /* ---------- pictures ---------- */
@@ -790,9 +790,15 @@ $("impFile").onchange=async e=>{
 render();
 (async()=>{
   await kvInit();mode="local";
-  if(!KV.has("recipes")){
-    try{const res=await fetch("recettes.json",{cache:"no-cache"});if(res.ok){const seed=await res.json();if(Array.isArray(seed)){recipes=seed;saveLocal()}}}catch(e){}
-  }else recipes=loadLocal();
+  recipes=loadLocal();
+  render();
+  /* nouvelles recettes publiées sur le site : ajoutées si absentes et jamais supprimées ici */
+  try{
+    const res=await fetch("recettes.json",{cache:"no-cache"});
+    if(res.ok){const pub=await res.json(),del=new Set(kvGet("deleted")||[]),have=new Set(recipes.map(x=>x.id));
+      const add=Array.isArray(pub)?pub.filter(x=>x&&typeof x.id==="string"&&!have.has(x.id)&&!del.has(x.id)):[];
+      if(add.length){recipes=[...add,...recipes];saveLocal();if(have.size)toast(`${add.length} nouvelle${add.length>1?"s":""} recette${add.length>1?"s":""} ajoutée${add.length>1?"s":""}`)}}
+  }catch(e){}
   $("note").textContent=recipes.length?"":"Ajoute ta première recette avec le bouton +.";$("note").hidden=!recipes.length?false:true;
   render();watchWeek();
   if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});

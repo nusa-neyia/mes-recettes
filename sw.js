@@ -1,6 +1,6 @@
 // Mode hors ligne : on essaie le réseau d'abord (pour avoir les mises à jour),
 // et on se rabat sur la copie gardée si le réseau ne répond pas (au supermarché par exemple).
-const CACHE = "mes-recettes-v1";
+const CACHE = "mes-recettes-v2";
 self.addEventListener("install", e => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", e => {
