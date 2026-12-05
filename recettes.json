@@ -1003,5 +1003,61 @@
 ],
 "notes": "Base de Cuisine et Création (barres banane-avoine). Le nappage chocolat et fruits secs vient de ta vidéo. Double les quantités pour une plaque entière (12 barres). Conservation : 5 jours dans une boîte hermétique, 7 à 10 jours au frigo, 1 mois au congélateur.",
 "rev": 1
+},
+{
+"id": "yassa-poulet",
+"created": 1796500030000,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "",
+"photo": "photos/yassa-poulet.svg",
+"title": "Yassa de poulet sénégalais",
+"cat": "plat",
+"diff": "moyen",
+"time": 90,
+"servings": 4,
+"unit": "pers",
+"desc": "Poulet mariné au citron, à la moutarde et au gingembre, rôti au four, servi sur des oignons confits aux olives vertes, avec du riz.",
+"kcal": 750,
+"prot": 45,
+"gluc": 66,
+"lip": 33,
+"tags": [
+"sénégalais",
+"poulet",
+"plat complet"
+],
+"ingredients": [
+"Pour le plat :",
+"4 cuisses de poulet",
+"5 oignons",
+"2 c. à soupe de moutarde",
+"1 c. à soupe de sel",
+"1 c. à soupe de poivre",
+"150 g d'olives vertes dénoyautées",
+"200 g de riz",
+"4 carottes (facultatif)",
+"Huile",
+"Pour la marinade :",
+"4 gousses d'ail",
+"1 piment doux",
+"1 poivron vert",
+"1 c. à soupe de moutarde",
+"1 c. à soupe de gingembre moulu",
+"1 citron (le jus)",
+"Sel, poivre",
+"Coriandre fraîche (facultatif)"
+],
+"steps": [
+"Laver le poulet, puis faire des entailles dans la chair.",
+"Mixer tous les ingrédients de la marinade. Étaler la moitié sur le poulet et mélanger l'autre moitié avec les oignons émincés.",
+"Faire griller le poulet quelques minutes dans un filet d'huile, puis le disposer sur une plaque allant au four avec les carottes coupées. Enfourner 1 heure à 180 °C en retournant à mi-cuisson.",
+"Pendant ce temps, faire cuire le riz.",
+"Dans la casserole où a cuit le poulet, ajouter un petit filet d'huile, les oignons marinés et 1 c. à soupe de moutarde. Saler, poivrer et faire revenir 10 minutes.",
+"Ajouter un bon verre d'eau et les olives, puis laisser confire et réduire à feu doux.",
+"Déposer le poulet cuit sur les oignons et servir avec le riz."
+],
+"notes": "Ta recette. J'ai seulement ajouté l'étape de cuisson du riz. Calories estimées par moi, avec le riz et environ 2 c. à soupe d'huile pour 4 personnes."
 }
 ]
