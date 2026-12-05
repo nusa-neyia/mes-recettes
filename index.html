@@ -337,7 +337,7 @@ async function deleteRecipe(id){
 }
 
 /* ---------- pictures ---------- */
-function photoSrc(p){if(typeof p!=="string"||!p)return"";if(/^data:image\/(jpeg|png|webp);base64,/.test(p))return p;if(/^[\w-]+$/.test(p))return"/_blob/"+p;return""}
+function photoSrc(p){if(typeof p!=="string"||!p)return"";if(/^photos\/[\w-]+\.(jpg|jpeg|png|webp)$/.test(p))return p;if(/^data:image\/(jpeg|png|webp);base64,/.test(p))return p;if(/^[\w-]+$/.test(p))return"/_blob/"+p;return""}
 function plate(r){
   const cat=catOf(r.cat);let s=0;for(const ch of r.id||"x")s=(s*31+ch.charCodeAt(0))%2147483647;s=s||7;
   const rnd=()=>(s=s*16807%2147483647)/2147483647,f=cat.food;let g="";
@@ -827,7 +827,9 @@ render();
     const res=await fetch("recettes.json",{cache:"no-cache"});
     if(res.ok){const pub=await res.json(),del=new Set(kvGet("deleted")||[]),have=new Set(recipes.map(x=>x.id));
       const add=Array.isArray(pub)?pub.filter(x=>x&&typeof x.id==="string"&&!have.has(x.id)&&!del.has(x.id)):[];
-      if(add.length){recipes=[...add,...recipes];saveLocal();if(have.size)toast(`${add.length} nouvelle${add.length>1?"s":""} recette${add.length>1?"s":""} ajoutée${add.length>1?"s":""}`)}}
+      /* photo publiée pour une recette qui n'en a pas encore ici */
+      let ph=0;if(Array.isArray(pub))for(const x of pub){const i=recipes.findIndex(y=>y.id===x?.id);if(i>=0&&!recipes[i].photo&&x.photo){recipes[i]={...recipes[i],photo:x.photo};ph++}}
+      if(add.length||ph){recipes=[...add,...recipes];saveLocal();render();if(add.length&&have.size)toast(`${add.length} nouvelle${add.length>1?"s":""} recette${add.length>1?"s":""} ajoutée${add.length>1?"s":""}`)}}
   }catch(e){}
   $("note").textContent=recipes.length?"":"Ajoute ta première recette avec le bouton +.";$("note").hidden=!recipes.length?false:true;
   render();watchWeek();
