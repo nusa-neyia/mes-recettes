@@ -494,7 +494,7 @@ function openEditor(r,defCat){
     ev.preventDefault();$("saveBtn").disabled=true;
     const out={...e,id:e.id||newId(),title:$("f-title").value.trim(),desc:$("f-desc").value.trim(),cat:$("f-cat").value,time:num($("f-time").value),servings:num($("f-serv").value),unit:$("f-unit").value,diff:$("f-diff").value,
       source:$("f-src").value.trim(),url:$("f-url").value.trim(),ingredients:lines($("f-ing").value),steps:lines($("f-steps").value),
-      tags:$("f-tags").value.split(",").map(s=>s.trim()).filter(Boolean),notes:$("f-notes").value.trim(),created:e.created||Date.now(),fav:!!e.fav,nutriEst:est};
+      tags:$("f-tags").value.split(",").map(s=>s.trim()).filter(Boolean),notes:$("f-notes").value.trim(),created:e.created||Date.now(),fav:!!e.fav,nutriEst:est,edited:true};
     MAC.forEach(m=>out[m.k]=num($("f-"+m.k).value));
     delete out.example;
     try{
@@ -829,7 +829,11 @@ render();
       const add=Array.isArray(pub)?pub.filter(x=>x&&typeof x.id==="string"&&!have.has(x.id)&&!del.has(x.id)):[];
       /* photo publiée pour une recette qui n'en a pas encore ici */
       let ph=0;if(Array.isArray(pub))for(const x of pub){const i=recipes.findIndex(y=>y.id===x?.id);if(i>=0&&!recipes[i].photo&&x.photo){recipes[i]={...recipes[i],photo:x.photo};ph++}}
-      if(add.length||ph){recipes=[...add,...recipes];saveLocal();render();if(add.length&&have.size)toast(`${add.length} nouvelle${add.length>1?"s":""} recette${add.length>1?"s":""} ajoutée${add.length>1?"s":""}`)}}
+      /* recette corrigée sur le site (rev plus récent) et jamais modifiée ici : mise à jour, en gardant favori et photo perso */
+      let up=0;if(Array.isArray(pub))for(const x of pub){const i=recipes.findIndex(y=>y.id===x?.id);if(i<0)continue;const l=recipes[i];
+        if(!l.edited&&(+x.rev||0)>(+l.rev||0)){recipes[i]={...x,fav:!!l.fav,photo:(l.photo&&!/^photos\//.test(l.photo))?l.photo:x.photo};up++}}
+      if(up&&have.size)toast(`${up} recette${up>1?"s":""} mise${up>1?"s":""} à jour`);
+      if(add.length||ph||up){recipes=[...add,...recipes];saveLocal();render();if(add.length&&have.size)toast(`${add.length} nouvelle${add.length>1?"s":""} recette${add.length>1?"s":""} ajoutée${add.length>1?"s":""}`)}}
   }catch(e){}
   $("note").textContent=recipes.length?"":"Ajoute ta première recette avec le bouton +.";$("note").hidden=!recipes.length?false:true;
   render();watchWeek();
