@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mes recettes</title>
-<meta name="theme-color" content="#0E1B48">
+<meta name="theme-color" content="#B9D4F1">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Recettes">
@@ -18,10 +18,10 @@
 /* VOICE everyday, a polished mobile recipe app like the person's references
    IDEA a phone recipe app: soft grey ground, white rounded cards, dark pill filters, photo-topped recipe sheet
    PICTURE the recipe list itself with photo thumbnails; in a recipe, a big photo and nutrition rings
-   COLOUR dusk palette: navy #0E1B48, mauve #C18DB4, rose #E2CAD8, periwinkle #87A7D0, slate #27425D, night #0E1F2F
+   COLOUR pastel blue #9EC3EA + butter yellow #F7E08E on butter cream, navy #0E1B48 for text and buttons
    TYPE Anton (heavy condensed) for display titles, Outfit for everything else
    LAYOUT greeting + add, search pill, chips, favourites strip, sections of rows; recipe opens as a phone-sized sheet */
-:root{color-scheme:light;--n:#0E1B48;--m:#C18DB4;--p:#E2CAD8;--b:#87A7D0;--s:#27425D;--d:#0E1F2F;--bg:light-dark(#F4EDF2,#0E1F2F);--card:light-dark(#ffffff,#172C40);--ink:light-dark(#0E1F2F,#F3EAF0);--soft:light-dark(#5E6E84,#A3B6CE);--line:light-dark(#E8DCE4,#27425D);--pill:light-dark(#0E1B48,#E2CAD8);--pillt:light-dark(#ffffff,#0E1B48);--lime:#C18DB4;--limet:#0E1B48;--kcal:#C18DB4;--kcalt:light-dark(#9A5A8A,#E2CAD8);--prot:light-dark(#0E1B48,#C9D7EA);--gluc:#87A7D0;--lip:light-dark(#D4A0C2,#F0DDE8);--track:light-dark(#EEF1F6,#22384F);--plat:light-dark(#DDE7F4,#1D3550);--dessert:light-dark(#D8DEEA,#23304C);--gouter:light-dark(#EBD6E5,#3A2A40);--petitdej:light-dark(#F2E6EE,#33293D);--violet:#27425D;--sun:#E2CAD8;--mint:light-dark(#27425D,#87A7D0);--pink:#C18DB4;--heart:light-dark(#A8609A,#E2CAD8);--c-plat:#87A7D0;--c-dessert:light-dark(#0E1B48,#E2CAD8);--c-gouter:#C18DB4;--c-petitdej:light-dark(#27425D,#B9CBE3)}
+:root{color-scheme:light;--n:#0E1B48;--b:#9EC3EA;--y:#F7E08E;--bg:#FFFAEA;--card:#ffffff;--ink:#0E1F2F;--soft:#5E6E84;--line:#EFE7CC;--pill:#0E1B48;--pillt:#ffffff;--lime:#F7E08E;--limet:#0E1B48;--kcal:#F2CF5B;--kcalt:#86690F;--prot:#0E1B48;--gluc:#9EC3EA;--lip:#5E86B8;--track:#F1F3F7;--plat:#DCEAF8;--dessert:#E4ECF6;--gouter:#FCF0C4;--petitdej:#FFF3CC;--violet:#27425D;--sun:#F7E08E;--mint:#27425D;--pink:#5E86B8;--heart:#D9667F;--c-plat:#9EC3EA;--c-dessert:#0E1B48;--c-gouter:#5E86B8;--c-petitdej:#F2CF5B}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -87,8 +87,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 .hero .ph{width:100%;height:100%}
 .round{position:absolute;top:16px;width:46px;height:46px;border-radius:50%;border:0;background:rgb(255 255 255/.92);color:#0E1B48;display:grid;place-items:center;box-shadow:0 2px 10px rgb(0 0 0/.12)}
 .round.l{left:16px}.round.r{right:16px}
-.round.on{color:#A8609A}
-.round.on svg{fill:#A8609A}
+.round.on{color:#D9667F}
+.round.on svg{fill:#D9667F}
 .body{background:var(--bg);border-radius:30px 30px 0 0;margin-top:-30px;position:relative;padding:24px 20px 28px}
 .tt{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
 .tt h2{font-size:28px;text-wrap:balance}
@@ -157,12 +157,12 @@ textarea{min-height:120px;resize:vertical}
 .toast button{min-height:38px;border-radius:999px;border:0;padding:0 14px;background:var(--lime);color:var(--limet);font-weight:600}
 .app{padding-bottom:120px}
 .view[hidden]{display:none}
-.band{position:relative;overflow:hidden;background:#87A7D0;color:#0E1B48;margin:calc(-1*max(28px,env(safe-area-inset-top))) calc(50% - 50vw) 0;padding:max(28px,env(safe-area-inset-top)) calc(50vw - 50%) 24px;border-radius:0 0 34px 34px}
+.band{position:relative;overflow:hidden;background:#B9D4F1;color:#0E1B48;margin:calc(-1*max(28px,env(safe-area-inset-top))) calc(50% - 50vw) 0;padding:max(28px,env(safe-area-inset-top)) calc(50vw - 50%) 24px;border-radius:0 0 34px 34px}
 .band>*{position:relative;z-index:1}
-.band.sun{background:#C18DB4;color:#0E1B48}
-.band.mint{background:#E2CAD8;color:#0E1B48}
+.band.sun{background:#F7E08E;color:#0E1B48}
+.band.mint{background:#B9D4F1;color:#0E1B48}
 .band .hello p{color:inherit;opacity:.85}
-.band .chip{background:rgb(255 255 255/.5);border-color:transparent;color:inherit}
+.band .chip{background:rgb(255 255 255/.6);border-color:transparent;color:inherit}
 .band .plus{background:#0E1B48;color:#fff}
 .band .chip b{color:inherit;opacity:.75}
 .band .chip[aria-pressed=true]{background:#0E1B48;color:#fff}
@@ -176,7 +176,7 @@ textarea{min-height:120px;resize:vertical}
 .stats .stat:nth-child(2){background:var(--petitdej)}
 .stats .stat:nth-child(3){background:var(--gouter)}
 .stat svg.i{color:inherit;opacity:.7}
-.tabbar{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);background:light-dark(#0E1B48,#27425D);color:#fff;border-radius:999px;padding:6px;display:flex;gap:4px;z-index:15;box-shadow:0 10px 28px rgb(14 27 72/.35)}
+.tabbar{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);background:light-dark(#0E1B48,#27425D);color:#fff;border-radius:999px;padding:6px;display:flex;gap:4px;z-index:15;box-shadow:0 10px 28px rgb(14 27 72/.25)}
 .tabbar button{border:0;background:transparent;color:inherit;border-radius:999px;min-height:48px;padding:0 16px;display:flex;align-items:center;gap:7px;font-weight:500;opacity:.8;white-space:nowrap}
 .tabbar button[aria-current=page]{background:var(--lime);color:var(--limet);opacity:1}
 .weeknav{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--card);border-radius:18px;padding:6px;margin:18px 0 0}
@@ -283,10 +283,10 @@ const I={
   cam:'<svg class="i" viewBox="0 0 24 24" style="width:28px;height:28px"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>'
 };
 const CATS=[
-    {k:"petitdej",n:"Petit-déj",pl:"Petits-déj",bg:"var(--petitdej)",c:"var(--c-petitdej)",food:["#E2CAD8","#ffffff","#C18DB4","#27425D"]},
-    {k:"plat",n:"Plat",pl:"Plats",bg:"var(--plat)",c:"var(--c-plat)",food:["#87A7D0","#C18DB4","#E2CAD8","#0E1B48"]},
-    {k:"gouter",n:"Goûter",pl:"Goûters",bg:"var(--gouter)",c:"var(--c-gouter)",food:["#C18DB4","#E2CAD8","#27425D","#87A7D0"]},
-    {k:"dessert",n:"Dessert",pl:"Desserts",bg:"var(--dessert)",c:"var(--c-dessert)",food:["#27425D","#C18DB4","#E2CAD8","#0E1B48"]}
+    {k:"petitdej",n:"Petit-déj",pl:"Petits-déj",bg:"var(--petitdej)",c:"var(--c-petitdej)",food:["#F7E08E","#ffffff","#9EC3EA","#27425D"]},
+    {k:"plat",n:"Plat",pl:"Plats",bg:"var(--plat)",c:"var(--c-plat)",food:["#9EC3EA","#F7E08E","#DCEAF8","#0E1B48"]},
+    {k:"gouter",n:"Goûter",pl:"Goûters",bg:"var(--gouter)",c:"var(--c-gouter)",food:["#F2CF5B","#FFF3CC","#27425D","#9EC3EA"]},
+    {k:"dessert",n:"Dessert",pl:"Desserts",bg:"var(--dessert)",c:"var(--c-dessert)",food:["#27425D","#9EC3EA","#F7E08E","#0E1B48"]}
 ];
 const MAC=[{k:"kcal",n:"Calories",u:"kcal",c:"var(--kcal)",ref:2000},{k:"prot",n:"Protéines",u:"g",c:"var(--prot)",ref:50},{k:"gluc",n:"Glucides",u:"g",c:"var(--gluc)",ref:260},{k:"lip",n:"Lipides",u:"g",c:"var(--lip)",ref:70}];
 const DIFF={facile:"Facile",moyen:"Moyen",difficile:"Difficile"};
