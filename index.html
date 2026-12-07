@@ -21,7 +21,7 @@
    COLOUR dusk palette: navy #0E1B48, mauve #C18DB4, rose #E2CAD8, periwinkle #87A7D0, slate #27425D, night #0E1F2F
    TYPE Anton (heavy condensed) for display titles, Outfit for everything else
    LAYOUT greeting + add, search pill, chips, favourites strip, sections of rows; recipe opens as a phone-sized sheet */
-:root{color-scheme:light dark;--n:#0E1B48;--m:#C18DB4;--p:#E2CAD8;--b:#87A7D0;--s:#27425D;--d:#0E1F2F;--bg:light-dark(#F4EDF2,#0E1F2F);--card:light-dark(#ffffff,#172C40);--ink:light-dark(#0E1F2F,#F3EAF0);--soft:light-dark(#5E6E84,#A3B6CE);--line:light-dark(#E8DCE4,#27425D);--pill:light-dark(#0E1B48,#E2CAD8);--pillt:light-dark(#ffffff,#0E1B48);--lime:#C18DB4;--limet:#0E1B48;--kcal:#C18DB4;--kcalt:light-dark(#9A5A8A,#E2CAD8);--prot:light-dark(#0E1B48,#C9D7EA);--gluc:#87A7D0;--lip:light-dark(#D4A0C2,#F0DDE8);--track:light-dark(#EEF1F6,#22384F);--plat:light-dark(#DDE7F4,#1D3550);--dessert:light-dark(#D8DEEA,#23304C);--gouter:light-dark(#EBD6E5,#3A2A40);--petitdej:light-dark(#F2E6EE,#33293D);--violet:#27425D;--sun:#E2CAD8;--mint:light-dark(#27425D,#87A7D0);--pink:#C18DB4;--heart:light-dark(#A8609A,#E2CAD8);--c-plat:#87A7D0;--c-dessert:light-dark(#0E1B48,#E2CAD8);--c-gouter:#C18DB4;--c-petitdej:light-dark(#27425D,#B9CBE3)}
+:root{color-scheme:light;--n:#0E1B48;--m:#C18DB4;--p:#E2CAD8;--b:#87A7D0;--s:#27425D;--d:#0E1F2F;--bg:light-dark(#F4EDF2,#0E1F2F);--card:light-dark(#ffffff,#172C40);--ink:light-dark(#0E1F2F,#F3EAF0);--soft:light-dark(#5E6E84,#A3B6CE);--line:light-dark(#E8DCE4,#27425D);--pill:light-dark(#0E1B48,#E2CAD8);--pillt:light-dark(#ffffff,#0E1B48);--lime:#C18DB4;--limet:#0E1B48;--kcal:#C18DB4;--kcalt:light-dark(#9A5A8A,#E2CAD8);--prot:light-dark(#0E1B48,#C9D7EA);--gluc:#87A7D0;--lip:light-dark(#D4A0C2,#F0DDE8);--track:light-dark(#EEF1F6,#22384F);--plat:light-dark(#DDE7F4,#1D3550);--dessert:light-dark(#D8DEEA,#23304C);--gouter:light-dark(#EBD6E5,#3A2A40);--petitdej:light-dark(#F2E6EE,#33293D);--violet:#27425D;--sun:#E2CAD8;--mint:light-dark(#27425D,#87A7D0);--pink:#C18DB4;--heart:light-dark(#A8609A,#E2CAD8);--c-plat:#87A7D0;--c-dessert:light-dark(#0E1B48,#E2CAD8);--c-gouter:#C18DB4;--c-petitdej:light-dark(#27425D,#B9CBE3)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -157,23 +157,20 @@ textarea{min-height:120px;resize:vertical}
 .toast button{min-height:38px;border-radius:999px;border:0;padding:0 14px;background:var(--lime);color:var(--limet);font-weight:600}
 .app{padding-bottom:120px}
 .view[hidden]{display:none}
-.band{position:relative;overflow:hidden;background:linear-gradient(165deg,#0E1B48 0%,#1B2F57 55%,#27425D 100%);color:#fff;margin:calc(-1*max(28px,env(safe-area-inset-top))) calc(50% - 50vw) 0;padding:max(28px,env(safe-area-inset-top)) calc(50vw - 50%) 24px;border-radius:0 0 34px 34px}
+.band{position:relative;overflow:hidden;background:linear-gradient(160deg,#87A7D0 0%,#C9C3DE 55%,#E2CAD8 100%);color:#0E1B48;margin:calc(-1*max(28px,env(safe-area-inset-top))) calc(50% - 50vw) 0;padding:max(28px,env(safe-area-inset-top)) calc(50vw - 50%) 24px;border-radius:0 0 34px 34px}
 .band>*{position:relative;z-index:1}
 .band::before,.band::after{content:"";position:absolute;border-radius:50%;z-index:0;filter:blur(38px);opacity:.75}
-.band::after{width:300px;height:260px;right:-80px;top:-110px;background:#C18DB4}
-.band::before{width:240px;height:180px;right:160px;bottom:-120px;background:#87A7D0;opacity:.55}
+.band::after{width:300px;height:260px;right:-80px;top:-110px;background:#C18DB4;opacity:.6}
+.band::before{width:240px;height:180px;right:160px;bottom:-120px;background:#fff;opacity:.5}
 .band.sun{background:linear-gradient(165deg,#C18DB4 0%,#E2CAD8 100%);color:#0E1B48}
 .band.sun::after{background:#87A7D0}.band.sun::before{background:#fff}
 .band.mint{background:linear-gradient(165deg,#87A7D0 0%,#E2CAD8 100%);color:#0E1B48}
 .band.mint::after{background:#C18DB4}.band.mint::before{background:#fff}
 .band .hello p{color:inherit;opacity:.85}
-.band .plus{background:var(--lime);color:var(--limet)}
-.band .chip{background:rgb(255 255 255/.14);border-color:transparent;color:inherit}
-.band.sun .chip,.band.mint .chip{background:rgb(255 255 255/.45)}
-.band.sun .plus,.band.mint .plus{background:#0E1B48;color:#fff}
+.band .chip{background:rgb(255 255 255/.5);border-color:transparent;color:inherit}
+.band .plus{background:#0E1B48;color:#fff}
 .band .chip b{color:inherit;opacity:.75}
-.band .chip[aria-pressed=true]{background:#fff;color:#0E1B48}
-.band.sun .chip[aria-pressed=true],.band.mint .chip[aria-pressed=true]{background:#0E1B48;color:#fff}
+.band .chip[aria-pressed=true]{background:#0E1B48;color:#fff}
 .band .weeknav{margin-top:18px}
 .band .additem .btn{background:#0E1B48;color:#fff}
 .dot{width:14px;height:14px;border-radius:50%;display:inline-block;flex:none}
