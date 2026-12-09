@@ -1059,5 +1059,50 @@
 "Déposer le poulet cuit sur les oignons et servir avec le riz."
 ],
 "notes": "Ta recette. J'ai seulement ajouté l'étape de cuisson du riz. Calories estimées par moi, avec le riz et environ 2 c. à soupe d'huile pour 4 personnes."
+},
+{
+"id": "madeleines-compote",
+"created": 1796848002268,
+"fav": false,
+"nutriEst": true,
+"url": "",
+"source": "",
+"photo": "photos/madeleines-compote.svg",
+"title": "Madeleines légères à la compote",
+"cat": "gouter",
+"diff": "facile",
+"time": 55,
+"servings": 14,
+"unit": "pieces",
+"desc": "Des madeleines moelleuses où la compote remplace le beurre. Le passage au frais et le choc de température donnent la bosse.",
+"tags": [
+"sans beurre",
+"léger",
+"compote"
+],
+"kcal": 48,
+"prot": 1.2,
+"gluc": 9.3,
+"lip": 0.5,
+"ingredients": [
+"1 œuf",
+"90 g de compote de pommes sans sucre ajouté",
+"40 g de sucre (ou miel / sirop d'agave)",
+"1 sachet de sucre vanillé (ou arôme vanille)",
+"100 g de farine (blanche, complète ou semi-complète)",
+"1 c. à café de levure chimique",
+"Options :",
+"1 pincée de sel",
+"Zeste de citron",
+"Quelques pépites de chocolat noir"
+],
+"steps": [
+"Fouetter l'œuf avec le sucre et le sucre vanillé, puis ajouter la compote.",
+"Incorporer la farine et la levure (et les options si tu en mets) jusqu'à obtenir une pâte lisse.",
+"Remplir les empreintes à madeleines aux 2/3 ou 3/4, puis placer au réfrigérateur de 30 minutes à 2 heures : c'est ce repos qui aide à faire la bosse.",
+"Préchauffer le four à 240 °C. Enfourner 3 à 5 minutes à 240 °C, puis baisser à 180 °C et poursuivre 7 à 8 minutes, jusqu'à ce qu'elles soient dorées.",
+"Laisser tiédir avant de démouler."
+],
+"notes": "Environ 12 à 16 madeleines : les quantités sont calculées pour 14.\nValeurs nutritionnelles estimées par madeleine, sans les options (avec du sucre blanc et de la farine blanche).\nDurée : 10 min de préparation, 30 min de repos minimum, 12 min de cuisson."
 }
 ]
