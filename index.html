@@ -13,6 +13,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE everyday, a polished mobile recipe app like the person's references
@@ -186,14 +187,14 @@ textarea{min-height:120px;resize:vertical}
 .wkLbl button{all:unset;cursor:pointer;color:var(--soft);font-size:13px;text-decoration:underline}
 .days{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px;margin-top:14px;align-items:start}
 .day{background:var(--card);border-radius:22px;padding:14px 14px 8px}
-.day.today{box-shadow:inset 0 0 0 2px var(--lime)}
+.day.today{box-shadow:inset 0 0 0 3px #F2CF5B}
 .dh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:4px}
 .dh h3{font-size:20px}
 .dh span{font-size:14px;color:var(--soft);white-space:nowrap}
 .meal{padding:6px 0;border-top:1px solid var(--line)}
 .mh{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:40px}
 .mh small{color:var(--soft);font-size:14px}
-.addm{width:36px;height:36px;border-radius:50%;border:1.5px dashed var(--line);background:none;color:var(--soft);font-size:20px;line-height:1;padding:0}
+.addm{width:36px;height:36px;border-radius:50%;border:1.5px dashed #9EC3EA;background:none;color:var(--n);font-size:20px;line-height:1;padding:0}
 .ents{display:grid;gap:6px;padding-bottom:4px}
 .ents:empty{display:none}
 .ent{display:flex;align-items:center;gap:6px;background:var(--bg);border-radius:14px;padding:5px 4px 5px 5px}
@@ -221,6 +222,20 @@ textarea{min-height:120px;resize:vertical}
 .itemw{display:flex;gap:4px;align-items:center}
 .itemw .item{flex:1}
 .itemw .x{border:0;background:none;color:var(--soft);width:40px;height:40px;font-size:20px}
+.steps li.st{cursor:pointer;transition:opacity .15s}
+.steps li.st[aria-pressed=true]{opacity:.45}
+.steps li.st[aria-pressed=true] span{text-decoration:line-through}
+.steps li.st[aria-pressed=true]::before{content:"✓";background:var(--soft)}
+.wake{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 14px;font-weight:500;font-size:14px}
+.wake[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:var(--limet)}
+.hint{color:var(--soft);font-size:14px;margin:-4px 0 10px}
+details.backup{background:var(--card);border-radius:20px;padding:0 18px}
+details.backup summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:56px;font-weight:600}
+details.backup summary::-webkit-details-marker{display:none}
+details.backup summary::after{content:"+";font-size:22px;color:var(--soft)}
+details.backup[open] summary::after{content:"−"}
+details.backup .empty{padding:0 0 18px;background:none}
+.sheet:focus{outline:none}
 @media(max-width:600px){.ov{padding:0}.sheet{border-radius:0;height:100%}.hero{height:280px}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.arrows{display:none}.mac svg{width:54px;height:54px}.macros{gap:4px}.stat{padding:10px}.stat b{font-size:15px}.tt{flex-direction:column;gap:4px}.tt .meta{margin:0}}
 @media(prefers-reduced-motion:no-preference){.sheet{animation:up .25s ease-out}@keyframes up{from{transform:translateY(24px);opacity:0}}}
 </style>
@@ -238,10 +253,10 @@ textarea{min-height:120px;resize:vertical}
  </div>
   <p class="note" id="note">Chargement de tes recettes…</p>
   <div id="list"></div>
-  <section class="sect"><div class="sh"><h2>Sauvegarde</h2></div>
+  <details class="sect backup"><summary>Sauvegarde et transfert</summary>
     <div class="empty"><span>Tes recettes et ton planning sont gardés sur cet appareil. Fais une sauvegarde de temps en temps, et importe-la pour les retrouver sur un autre téléphone ou ordinateur.</span>
     <span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="expBtn">Sauvegarder</button><label class="btn ghost" style="position:relative;cursor:pointer">Importer<input id="impFile" type="file" accept="application/json,.json" style="position:absolute;inset:0;opacity:0;cursor:pointer" aria-label="Importer une sauvegarde"></label></span></div>
-  </section>
+  </details>
 </section>
 <section class="view" id="v-semaine" hidden>
  <div class="band sun">
@@ -266,7 +281,7 @@ textarea{min-height:120px;resize:vertical}
   <button type="button" data-view="courses"><svg class="i" viewBox="0 0 24 24"><path d="M3 4h3l2.5 11h10L21 8H7.5"/><circle cx="10" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg>Courses</button>
 </nav>
 
-<div class="ov" id="ov"><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Recette"></div></div>
+<div class="ov" id="ov"><div class="sheet" id="sheet" tabindex="-1" role="dialog" aria-modal="true" aria-label="Recette"></div></div>
 <div class="toast" id="toast"><span id="toastMsg"></span><button id="toastBtn" type="button">Annuler</button></div>
 
 <script>
@@ -378,12 +393,12 @@ function render(){
       :`<div class="empty">${c.k==="fav"?"Touche le cœur d'une recette pour la retrouver ici.":`<span>Pas encore de recette dans cette section.</span><button class="btn" type="button" data-new="${c.k}">Ajouter</button>`}</div>`;
     html+=`</section>`;
   }
-  if(query&&!vis.length)html=`<section class="sect"><div class="empty">Aucune recette ne correspond à « ${esc(query)} ».</div></section>`;
+  if(query&&!vis.length)html=`<section class="sect"><div class="empty"><span>Aucune recette ne correspond à « ${esc(query)} ».</span><button class="btn ghost" type="button" data-clearq>Effacer la recherche</button></div></section>`;
   $("list").innerHTML=html;
 }
 
 /* ---------- detail ---------- */
-let cur=null,factor=1,pane="ing",have=new Set();
+let cur=null,factor=1,pane="ing",have=new Set(),done=new Set(),wl=null;
 function scaleLine(line,f){
   if(f===1)return line;
   const p=x=>parseFloat(String(x).replace(",","."));
@@ -393,7 +408,7 @@ function ring(v,ref,c){
   const p=Math.max(0,Math.min(1,v/ref)),C=2*Math.PI*26;
   return `<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="none" stroke="var(--track)" stroke-width="7"/><circle cx="32" cy="32" r="26" fill="none" style="stroke:${c}" stroke-width="7" stroke-linecap="round" stroke-dasharray="${(C*p).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 32 32)"/><text x="32" y="36.5" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">${Math.round(p*100)}%</text></svg>`;
 }
-function openDetail(id){cur=recipes.find(r=>r.id===id);if(!cur)return;factor=1;pane="ing";have=new Set();drawDetail();showOv()}
+function openDetail(id){cur=recipes.find(r=>r.id===id);if(!cur)return;factor=1;pane="ing";have=new Set();done=new Set();drawDetail();showOv()}
 function drawDetail(){
   const r=cur,base=+r.servings||0,serv=base?Math.round(base*factor):0;
   const url=/^https:\/\//i.test(r.url||"")?r.url:"";
@@ -417,7 +432,7 @@ function drawDetail(){
     <div class="seg"><button type="button" data-pane="ing" aria-pressed="${pane==="ing"}">Ingrédients</button><button type="button" data-pane="steps" aria-pressed="${pane==="steps"}">Préparation</button></div>
     ${pane==="ing"?`<div class="ih"><h3>${nIng} ingrédient${nIng>1?"s":""}</h3>${base?`<span class="serv"><button type="button" data-act="minus" aria-label="Moins">−</button><input id="servIn" type="number" min="1" inputmode="numeric" value="${serv}" aria-label="Quantité"> ${UNITS[uOf(r)][serv>1?1:0]}<button type="button" data-act="plus" aria-label="Plus">+</button></span>${factor!==1?`<button class="btn ghost" type="button" data-act="reset" style="min-height:36px;padding:0 12px">Revenir à ${esc(qty(base,uOf(r)))}</button>`:""}`:""}</div>
       <ul class="ing">${(r.ingredients||[]).map((x,i)=>isG(x)?`<li class="grp">${esc(x.replace(/\s*:\s*$/,""))}</li>`:`<li><button type="button" data-have="${i}" aria-pressed="${have.has(i)}"><span class="q">${esc(scaleLine(x,factor))}</span>${have.has(i)?'<span class="ok">J\'ai déjà</span>':""}<span class="ck">${have.has(i)?I.check:""}</span></button></li>`).join("")||'<li class="status">Aucun ingrédient noté.</li>'}</ul>`
-    :`<div class="ih"><h3>${(r.steps||[]).length} étape${(r.steps||[]).length>1?"s":""}</h3></div><ol class="steps">${(r.steps||[]).map(s=>`<li><span>${esc(s)}</span></li>`).join("")||'<li><span class="status">Aucune étape notée.</span></li>'}</ol>`}
+    :`<div class="ih"><h3>${(r.steps||[]).length} étape${(r.steps||[]).length>1?"s":""}</h3>${"wakeLock" in navigator?`<button class="wake" type="button" data-act="wake" aria-pressed="${!!wl}">${wl?"Écran allumé ✓":"Garder l'écran allumé"}</button>`:""}</div>${(r.steps||[]).length?'<p class="hint">Touche une étape quand elle est faite.</p>':""}<ol class="steps">${(r.steps||[]).map((s,i)=>`<li class="st" data-step="${i}" role="button" tabindex="0" aria-pressed="${done.has(i)}"><span>${esc(s)}</span></li>`).join("")||'<li><span class="status">Aucune étape notée.</span></li>'}</ol>`}
     ${r.notes?`<div class="notes"><b>Notes</b><br>${esc(r.notes)}</div>`:""}
     ${url?`<a class="src" href="${esc(url)}" target="_blank" rel="noopener">Voir la recette d'origine</a>`:""}
     <div class="foot"><button class="btn lime" type="button" data-act="plan">Ajouter au planning</button><button class="btn" type="button" data-act="edit">Modifier</button><button class="btn red" type="button" data-act="del">Supprimer</button></div>
@@ -542,8 +557,20 @@ ${txt||"(voir les images)"}`;
 }
 
 /* ---------- overlay & toast ---------- */
-function showOv(){$("ov").classList.add("on");$("sheet").scrollTop=0;document.body.style.overflow="hidden"}
-function hideOv(){$("ov").classList.remove("on");document.body.style.overflow="";cur=null;pk=null}
+let lastFocus=null;
+function showOv(){
+  if(!$("ov").classList.contains("on"))lastFocus=document.activeElement;
+  $("ov").classList.add("on");$("sheet").scrollTop=0;document.body.style.overflow="hidden";
+  if(!(history.state&&history.state.ov))try{history.pushState({ov:1},"",location.href)}catch(e){}
+  $("sheet").focus({preventScroll:true});
+}
+function hideOv(fromPop){
+  $("ov").classList.remove("on");document.body.style.overflow="";cur=null;pk=null;
+  if(wl){const w=wl;wl=null;w.release().catch(()=>{})}
+  if(fromPop!==true&&history.state&&history.state.ov)try{history.back()}catch(e){}
+  if(lastFocus&&lastFocus.isConnected)lastFocus.focus({preventScroll:true});lastFocus=null;
+}
+window.addEventListener("popstate",()=>{if($("ov").classList.contains("on"))hideOv(true)});
 function toast(msg,undo){
   $("toastMsg").textContent=msg;$("toastBtn").style.display=undo?"":"none";$("toast").classList.add("on");
   clearTimeout(toastT);toastT=setTimeout(()=>$("toast").classList.remove("on"),undo?7000:2500);
@@ -556,6 +583,7 @@ $("tabs").onclick=e=>{const b=e.target.closest("[data-tab]");if(b){tab=b.dataset
 $("list").onclick=e=>{
   const c=e.target.closest("[data-id]");if(c)return openDetail(c.dataset.id);
   const n=e.target.closest("[data-new]");if(n)return openEditor(null,n.dataset.new);
+  if(e.target.closest("[data-clearq]")){$("q").value="";query="";render();$("q").focus();return}
   const s=e.target.closest("[data-scroll]");if(s){const st=$("strip");st.scrollBy({left:+s.dataset.scroll*st.clientWidth*.8,behavior:"smooth"})}
 };
 $("list").addEventListener("keydown",e=>{if(e.target.id==="strip"&&(e.key==="ArrowRight"||e.key==="ArrowLeft")){e.preventDefault();e.target.scrollBy({left:(e.key==="ArrowRight"?1:-1)*260,behavior:"smooth"})}});
@@ -564,6 +592,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("ov").classList.c
 $("sheet").addEventListener("click",async e=>{
   if(pk&&pickerClick(e))return;
   const p=e.target.closest("[data-pane]");if(p){pane=p.dataset.pane;drawDetail();return}
+  const st=e.target.closest("[data-step]");if(st){const i=+st.dataset.step;done.has(i)?done.delete(i):done.add(i);drawDetail();return}
   const hv=e.target.closest("[data-have]");if(hv){const i=+hv.dataset.have;have.has(i)?have.delete(i):have.add(i);drawDetail();return}
   const b=e.target.closest("[data-act]");if(!b)return;const a=b.dataset.act;
   if(a==="close")hideOv();
@@ -572,12 +601,19 @@ $("sheet").addEventListener("click",async e=>{
   else if(a==="plan")openPicker({rid:cur.id});
   else if(a==="plus"||a==="minus"){const base=+cur.servings,next=Math.max(1,Math.round(base*factor)+(a==="plus"?1:-1));factor=next/base;drawDetail()}
   else if(a==="reset"){factor=1;drawDetail()}
+  else if(a==="wake")setWake(!wl);
   else if(a==="fav"){const r={...cur,fav:!cur.fav};cur=r;drawDetail();try{await saveRecipe(r)}catch(err){toast("Modification impossible")}}
   else if(a==="nutri"){b.disabled=true;b.textContent="Claude calcule…";try{const o=await estimate(cur);const r={...cur,...o,nutriEst:true};cur=r;drawDetail();await saveRecipe(r)}catch(err){toast(claudeErr(err));drawDetail()}}
   else if(a==="del"){$("askDel").classList.add("on");$("askDel").scrollIntoView({block:"center"})}
   else if(a==="delno")$("askDel").classList.remove("on");
   else if(a==="delyes"){lastDeleted=cur;hideOv();try{await deleteRecipe(lastDeleted.id);toast("Recette supprimée",true)}catch(err){toast("Suppression impossible")}}
 });
+$("sheet").addEventListener("keydown",e=>{const st=e.target.closest&&e.target.closest("[data-step]");if(st&&(e.key==="Enter"||e.key===" ")){e.preventDefault();st.click()}});
+async function setWake(on){
+  try{if(on){wl=await navigator.wakeLock.request("screen");wl.addEventListener("release",()=>{wl=null;if(cur&&pane==="steps")drawDetail()})}else if(wl){const w=wl;wl=null;await w.release()}}
+  catch(err){wl=null;toast("Impossible de garder l'écran allumé ici")}
+  if(cur)drawDetail();
+}
 $("sheet").addEventListener("input",e=>{if(e.target.id==="pkQ"&&pk){pk.q=e.target.value.trim();drawPkList()}});
 $("sheet").addEventListener("change",e=>{if(e.target.id==="pkN"&&pk)pk.n=Math.max(1,Math.round(num(e.target.value)||1));if(e.target.id==="servIn"&&cur){const v=Math.max(1,Math.round(num(e.target.value)||1));factor=v/(+cur.servings);drawDetail()}});
 $("toastBtn").onclick=async()=>{if(lastDeleted){const r=lastDeleted;lastDeleted=null;$("toast").classList.remove("on");try{await saveRecipe(r)}catch(e){}}};
@@ -756,7 +792,7 @@ function renderShop(){
   if(!items.length&&!ex.length){$("shop").innerHTML=`<div class="empty" style="margin-top:16px"><span>Ta liste est vide. Planifie des repas dans l'onglet Semaine : les ingrédients arrivent ici tout seuls.</span><button class="btn" type="button" data-goto="semaine">Planifier ma semaine</button></div>`;return}
   const total=items.length+ex.length,done=items.filter(i=>ck[i.id]).length+ex.filter(i=>ck["x"+i.id]).length;
   const itemB=(id,nm,sub,am)=>`<button class="item" type="button" data-ck="${esc(id)}" aria-pressed="${!!ck[id]}"><span class="ck">${ck[id]?I.check:""}</span><span class="nm">${esc(cap(nm))}${sub?`<small>${esc(sub)}</small>`:""}</span>${am?`<span class="am">${esc(am)}</span>`:""}</button>`;
-  let h=`<div class="shopbar"><b>${done} / ${total} dans le panier</b><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost" type="button" data-shop="copy">Copier la liste</button>${done?'<button class="btn ghost" type="button" data-shop="reset">Tout décocher</button>':""}</span></div>`;
+  let h=`<div class="shopbar"><b>${done} / ${total} dans le panier</b><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost" type="button" data-shop="copy">${navigator.share?"Partager la liste":"Copier la liste"}</button>${done?'<button class="btn ghost" type="button" data-shop="reset">Tout décocher</button>':""}</span></div>`;
   if(uses.length)h+=`<p class="for">Pour : ${uses.map(u=>`${esc(u.r.title)} (${esc(qty(u.n,uOf(u.r)))})`).join(", ")}</p>`;
   if(ex.length)h+=`<section class="aisle"><h2 style="display:flex;align-items:center;gap:10px"><i class="dot" style="background:var(--lip)"></i>Ajouts perso</h2><div class="items">${[...ex].sort((a,b)=>(ck["x"+a.id]?1:0)-(ck["x"+b.id]?1:0)).map(x=>`<div class="itemw">${itemB("x"+x.id,x.t,"","")}<button class="x" type="button" data-rmx="${esc(x.id)}" aria-label="Retirer">×</button></div>`).join("")}</div></section>`;
   for(const a of AISLES){const its=items.filter(i=>i.aisle===a).sort((x,y)=>(ck[x.id]?1:0)-(ck[y.id]?1:0)||x.name.localeCompare(y.name,"fr"));if(!its.length)continue;
@@ -775,6 +811,7 @@ $("shop").addEventListener("click",async e=>{
     let t=`Courses · ${dShort(wk)} – ${dShort(addDays(wk,6))}\n`;
     if(shopSt.extra.length)t+=`\nAjouts perso\n`+shopSt.extra.map(x=>`- ${x.t}`).join("\n")+"\n";
     for(const a of AISLES){const its=items.filter(i=>i.aisle===a);if(its.length)t+=`\n${a}\n`+its.map(i=>`- ${cap(i.name)}${i.am?" : "+i.am:""}`).join("\n")+"\n"}
+    if(navigator.share){try{await navigator.share({title:"Liste de courses",text:t});return}catch(err){if(err&&err.name==="AbortError")return}}
     try{await navigator.clipboard.writeText(t);toast("Liste copiée : colle-la dans Notes ou un message")}catch(err){toast("Copie impossible sur cet appareil")}
   }
 });
@@ -789,6 +826,7 @@ function setView(v){
   document.querySelectorAll("#tabbar [data-view]").forEach(b=>{if(b.dataset.view===view)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
   if(view==="semaine")renderPlan();if(view==="courses")renderShop();renderWeekLbl();
   window.scrollTo(0,0);
+  if(view==="semaine")requestAnimationFrame(()=>{const t=document.querySelector(".day.today"),f=document.querySelector(".day");if(t&&t!==f&&t.offsetTop!==f.offsetTop)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-16,behavior:"smooth"})});
 }
 $("tabbar").addEventListener("click",e=>{const b=e.target.closest("[data-view]");if(!b)return;try{location.hash=b.dataset.view}catch(err){}setView(b.dataset.view)});
 window.addEventListener("hashchange",()=>{const v=location.hash.slice(1);if(VIEWS.includes(v)&&v!==view)setView(v)});
