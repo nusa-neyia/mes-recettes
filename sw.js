@@ -1,7 +1,7 @@
 // Hors ligne et rapidité :
 // - la page et la liste des recettes : réseau d'abord (pour avoir les mises à jour), copie gardée sinon ;
 // - photos, icônes et polices : copie gardée tout de suite, mise à jour en arrière-plan.
-const CACHE = "mes-recettes-v11";
+const CACHE = "mes-recettes-v12";
 const SHELL = ["./", "index.html", "recettes.json", "manifest.webmanifest", "icon-192.png"];
 
 self.addEventListener("install", e => {
